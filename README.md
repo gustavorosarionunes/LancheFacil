@@ -67,3 +67,8 @@ João Vitor Rosera | Analista de QA (Quality Assurance)
 Planejamento da estratégia de testes, execução dos roteiros de integração/sistema, abertura e controle do ciclo de vida dos relatórios de bugs.
 
 Trabalho acadêmico apresentado à Universidade da Região de Joinville - UNIVILLE, Junho de 2026.
+
+## 🔒 Nota de Segurança (Produção)
+Este repositório é uma demonstração acadêmica front-end. Antes de publicar em produção:
+- Substitua o login demonstrativo em `index.html` por **Firebase Authentication**.
+- Aplique regras restritivas no Realtime Database (use [`database.rules.example.json`](database.rules.example.json) como ponto de partida).

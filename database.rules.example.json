@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "menuItems": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "pedidos": {
+      ".read": "auth != null",
+      ".write": true
+    },
+    "contador": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
